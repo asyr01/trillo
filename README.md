@@ -2,6 +2,8 @@
 
 A responsive hotel booking page built with Flexbox and Sass.
 
+![Screenshot](docs/screenshot.jpg)
+
 ## Highlights
 
 - Layout built with Flexbox throughout (sidebar navigation, gallery, reviews, booking section)
