@@ -2,6 +2,8 @@
 
 A responsive hotel booking page built with Flexbox and Sass.
 
+**Live:** https://asyr01.github.io/trillo/
+
 ![Screenshot](docs/screenshot.jpg)
 
 ## Highlights
